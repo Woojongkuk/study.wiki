@@ -16,6 +16,6 @@
 # 문서 링크
 [TEST] (https://github.com/Woojongkuk/study)
 
-[미생성 문서1] (https://github.com/Woojongkuk/study/wiki/미생성
+[미생성 문서1] (https://github.com/Woojongkuk/study/wiki/미생성)
 
 [[미생성 문서2]]
