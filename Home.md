@@ -12,6 +12,6 @@
 ### 용어 목록
 * 용어1
 * 용어2
-  * 용어 2-1
+  ** 용어 2-1
 # 문서 링크
 [TEST] (https://github.com/Woojongkuk/study)
